@@ -2,7 +2,7 @@
 'use strict';
 
 // Статический прокси — API не нужен
-const STATIC_PROXY = { ip: '103.75.126.27', port: 443, secret: 'd4cf95473aefd3effc1e0a3d3fbb9040' };
+const STATIC_PROXY = { ip: '213.239.158.241', port: 443, secret: 'eefe9fc6a96bf4235bcfc8c92450c6fac47777772e6d6675612e7275' };
 
 const LS_CACHE_KEY = 'proxy_cache';
 let currentProxy = null;
