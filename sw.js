@@ -1,12 +1,12 @@
 // Proxy Landing — Service Worker (PWA)
 // Версия кэша: обновляй при деплое чтобы сбросить старый кэш у пользователей
-const CACHE_NAME = 'proxy-landing-v10';
+const CACHE_NAME = 'proxy-landing-v11';
 
 const PRECACHE = [
   '/',
   '/index.html',
   '/app.js?v=10', '/qr0.png', '/qr1.png', '/qr2.png', '/proxy/get.html', '/icon-192.png',
-  '/dog.png', '/rocket.png',
+  '/orbit.svg', '/dog.png', '/rocket.png',
   '/manifest.json?v=10',
 ];
 

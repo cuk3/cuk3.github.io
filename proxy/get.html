@@ -3,48 +3,47 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Murin Proxy — бесплатные прокси для Telegram</title>
-<meta name="theme-color" content="#000000">
+<meta name="theme-color" content="#060b12">
 <meta name="description" content="Выберите подключение и откройте его в Telegram. Для телефона и компьютера.">
 <meta property="og:image" content="https://cuk3.github.io/og-preview.png?v=10">
 <link rel="icon" href="/dog.png">
 <link rel="manifest" href="/manifest.json?v=10">
-<style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@700&amp;family=Wix+Madefor+Text:wght@400;600;700&amp;display=swap"><style>
 *{box-sizing:border-box}
-body{margin:0;color:#ffffff;background:black;font:16px/1.45 Arial,sans-serif;min-height:100vh}
-main{width:min(920px,91%);margin:auto}
-header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
-header{padding:27px 0;border-bottom:1px solid #292929}
-strong{font-size:21px;letter-spacing:-.7px}
-strong img{vertical-align:middle;width:44px;margin-right:6px}
-a{color:#ffffff;text-decoration:none}
+body{margin:0;color:#f2f4f7;background:radial-gradient(ellipse 52% 70% at 91% 15%,#272c33,transparent),#060b12;font:16px/1.5 'Wix Madefor Text',Arial,sans-serif;min-height:100vh}
+main{width:min(1120px,88%);margin:auto}
+header,footer,.row,strong,.vpn{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{height:84px;position:relative}
+header:before{content:'';position:absolute;inset:0 calc((100% - 100vw)/2);background:#060b12;z-index:-1;border-bottom:1px solid #1b222e}
+body{overflow-x:hidden}
+strong{font-size:19px;gap:6px}
+strong img,.vpn img{width:44px;mix-blend-mode:screen}
+a{color:inherit;text-decoration:none}
 a:hover{text-decoration:underline}
-section{display:grid;grid-template-columns:1fr 310px;gap:8%;align-items:center;padding:clamp(38px,9vh,112px) 0}
-h1{font-size:clamp(36px,5vw,58px);letter-spacing:-.05em;line-height:1.04;margin:0}
-em{color:#ffffff;font-style:normal}
-p,small,footer{color:#b0b0b0}
-p{margin:20px 0 28px}
-button,.go{font:inherit;cursor:pointer;border:1px solid #343434;background:#101010;color:white;padding:14px 16px;border-radius:14px}
-button:hover{border-color:#ffffff}
-nav button{display:flex;align-items:center;text-align:left;width:100%;margin-bottom:8px;gap:15px}
-nav button:before{content:'';border:1px solid #828282;width:16px;height:16px;border-radius:50%}
-[aria-pressed=true]{border-color:#ffffff;background:#202020}
-[aria-pressed=true]:before{background:#ffffff;box-shadow:inset 0 0 0 4px #202020}
-small{display:block;font-size:14px}
-.go{flex:1;background:#ffffff;color:#000000;text-align:center;font-weight:bold;border-color:transparent}
-.row{margin-top:20px}
-aside{text-align:center;background:#101010;border:1px solid #303030;padding:25px;border-radius:26px}
-aside img{display:block;width:100%;border-radius:16px;margin-bottom:20px}
-aside small{margin-top:6px}
-footer{padding:24px 0;border-top:1px solid #292929;flex-wrap:wrap;font-size:14px}
-@media(max-width:760px){section{display:block;padding:32px 0}aside{max-width:290px;margin:32px auto 0}header{padding:14px 0;font-size:14px}.row{gap:7px;font-size:14px}.row>*{padding:15px 8px}p{margin:16px 0 20px}strong{font-size:18px}}
-
-strong,.vpn{display:flex;align-items:center}
-strong img{width:58px;border-radius:50%}
-.vpn img{width:44px;border-radius:50%}
+section{display:grid;grid-template-columns:52% 44%;justify-content:space-between;align-items:center;padding:64px 0}
+h1{font:700 clamp(42px,5vw,68px)/1.04 'Wix Madefor Display',Arial,sans-serif;letter-spacing:-.045em;margin:0}
 em{font-style:normal}
-.go:hover{background:#ddd;text-decoration:none}
-button:focus-visible,a:focus-visible{outline:2px solid white;outline-offset:3px}
-@media(max-width:760px){strong img{width:46px}footer{justify-content:center;gap:4px 20px}}
+p,small,footer,header a{color:#98a2b3}
+p{font-size:18px;margin:20px 0 26px;max-width:510px}
+button,.go{font:inherit;cursor:pointer;border:1px solid #212a39;background:#101620;color:white;padding:15px 20px;border-radius:15px}
+button:hover{border-color:#aeb6c4}
+nav button{display:flex;align-items:center;text-align:left;width:100%;margin-bottom:8px;gap:14px;padding:12px 18px}
+nav span{display:flex;flex:1;align-items:center;justify-content:space-between}
+nav button:before{content:'';border:1px solid #687284;width:16px;height:16px;border-radius:50%}
+[aria-pressed=true]{border-color:#8590a1;background:#1a222e}
+[aria-pressed=true]:before{background:white;box-shadow:inset 0 0 0 4px #1a222e}
+small{display:block;font-size:14px}
+.go{background:#ebebeb;color:#060b12;font-weight:600;box-shadow:0 6px 26px #ffffff18;text-align:center;padding:16px 27px}
+.row{margin-top:24px;justify-content:flex-start}
+aside{text-align:center;position:relative;place-items:center;display:grid}
+aside:before{content:'';width:96%;aspect-ratio:1;background:url('/orbit.svg') center/contain no-repeat,radial-gradient(circle,#ffffff4a,transparent 65%);grid-area:1/1}
+aside img{grid-area:1/1;width:47%;border-radius:18px;position:relative}
+aside b{font-size:18px}
+aside small{max-width:300px}
+footer{padding:24px 0;border-top:1px solid #202936;flex-wrap:wrap;font-size:15px}
+.vpn{gap:0}
+@media(max-width:900px){nav span{display:block}}
+@media(max-width:760px){section{display:block;padding:36px 0}aside{max-width:390px;margin:30px auto 0}aside img{width:51%}header{height:68px;font-size:14px}.row{gap:8px;font-size:14px}.row>*{padding:15px 8px}.go{flex:1}p{font-size:16px;margin:16px 0 20px}strong{font-size:17px}h1{font-size:clamp(32px,9vw,50px)}footer{justify-content:center;gap:2px 20px}}
 </style>
 <main>
 <header><strong><img src="/dog.png" alt="">Murin Proxy</strong><a href="https://t.me/murinvpn">Наш канал ↗</a></header>
