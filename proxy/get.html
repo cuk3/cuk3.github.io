@@ -42,9 +42,18 @@ aside b{font-size:18px}
 aside small{max-width:300px}
 footer{padding:24px 0;border-top:1px solid #202936;flex-wrap:wrap;font-size:15px}
 .vpn{gap:0}
-@media(max-width:900px){nav span{display:block}}
-@media(max-width:760px){section{display:block;padding:36px 0}aside{max-width:390px;margin:30px auto 0}aside img{width:51%}header{height:68px;font-size:14px}.row{gap:8px;font-size:14px}.row>*{padding:15px 8px}.go{flex:1}p{font-size:16px;margin:16px 0 20px}strong{font-size:17px}h1{font-size:clamp(32px,9vw,50px)}footer{justify-content:center;gap:2px 20px}}
 </style>
+<style id="compact" media="(max-width: 1024px), (pointer: coarse) and (max-width: 1180px)">
+main{width:min(92%,560px)}
+nav span{display:block}
+section{display:block;padding:36px 0}aside{max-width:390px;margin:30px auto 0}aside img{width:51%}header{height:68px;font-size:14px}.row{gap:8px;font-size:14px}.row>*{padding:15px 8px}.go{flex:1}p{font-size:16px;margin:16px 0 20px}strong{font-size:17px}h1{font-size:clamp(32px,9vw,50px)}footer{justify-content:center;gap:2px 20px}
+@media(max-width:350px){header{gap:4px}strong{font-size:15px}strong img{width:34px}.row{flex-wrap:wrap}.row>*{min-width:100%}}
+</style>
+<script>
+if (new URLSearchParams(location.search).get('view') === 'mobile') {
+  document.getElementById('compact').media = 'all'
+}
+</script>
 <main>
 <header><strong><img src="/dog.png" alt="">Murin Proxy</strong><a href="https://t.me/murinvpn">Наш канал ↗</a></header>
 <section>
