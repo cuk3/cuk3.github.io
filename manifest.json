@@ -1,11 +1,11 @@
-﻿{
-  "name": "икс Телеграм",
-  "short_name": "иксТ",
-  "description": "есплатный MTProxy для Telegram — обход блокировок за 10 секунд",
+{
+  "name": "Murin Proxy",
+  "short_name": "Murin",
+  "description": "Бесплатные прокси для Telegram",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#111111",
-  "theme_color": "#111111",
+  "background_color": "#091517",
+  "theme_color": "#091517",
   "lang": "ru",
   "icons": [
     {
