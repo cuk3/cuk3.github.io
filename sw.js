@@ -1,4 +1,4 @@
-const CACHE = 'proxy-landing-v15'
+const CACHE = 'proxy-landing-v16'
 const assets = ['/app.js?v=13', '/qr-mt3.png', '/qr1.png', '/qr2.png',
   '/dog.png', '/rocket.png', '/orbit.svg', '/icon-192.png', '/manifest.json?v=10']
 const pages = ['/', '/index.html', '/proxy/get.html']

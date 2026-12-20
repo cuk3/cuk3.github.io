@@ -44,6 +44,7 @@ aside small{max-width:300px}
 footer{padding:24px 0;border-top:1px solid #202936;flex-wrap:wrap;font-size:15px}
 .vpn{gap:0}
 nav summary{cursor:pointer;font-size:.85rem;padding:.4rem 0}nav button:disabled{opacity:.6;cursor:not-allowed}
+nav .backup summary{color:#efc57b;font-size:.95rem}nav .backup:has([aria-pressed=true]) summary:after{content:" · выбран"}
 </style>
 <style id="compact" media="(max-width: 900px), (orientation: portrait) and (max-width: 1180px)">
 /* Scale the complete layout together on wide portrait WebViews. */
@@ -78,6 +79,7 @@ footer{justify-content:center;gap:.25rem 1.25rem;font-size:.94rem;padding:1.25re
   .row{grid-template-columns:1fr}
 }
 nav summary{cursor:pointer;font-size:.85rem;padding:.4rem 0}nav button:disabled{opacity:.6;cursor:not-allowed}
+nav .backup summary{color:#efc57b;font-size:.95rem}nav .backup:has([aria-pressed=true]) summary:after{content:" · выбран"}
 </style>
 </head>
 <body>
@@ -86,10 +88,12 @@ nav summary{cursor:pointer;font-size:.85rem;padding:.4rem 0}nav button:disabled{
 <section>
 <div>
 <h1>Бесплатные прокси<br>для <em>Telegram</em></h1>
-<p>Начните с основного. Если сообщения или видео не загружаются, попробуйте другой вариант.</p>
+<p>Сначала попробуйте MT3. Если Telegram не подключается, переключитесь с Wi-Fi на мобильную сеть или наоборот.</p>
 <nav aria-label="Выбор прокси">
-<button aria-pressed="true" data-url="https://t.me/proxy?server=mt3.vormx.xyz&amp;port=443&amp;secret=ee8a15b35bbee630413053b19f9f8a40396d74332e766f726d782e78797a" data-qr="qr-mt3"><span>Основной<small>MTProto · MT3</small></span></button>
-<button data-qr="qr2" aria-pressed="false" data-host="mt" data-key="842c109995aea8c7a9f4bc079a2e77f8"><span>Через Москву<small>Москва → Финляндия</small></span></button>
+<button aria-pressed="true" data-url="https://t.me/proxy?server=mt3.vormx.xyz&amp;port=443&amp;secret=ee8a15b35bbee630413053b19f9f8a40396d74332e766f726d782e78797a" data-qr="qr-mt3"><span>Основной · MT3<small>MTProto</small></span></button>
+<details class="backup"><summary>Резерв через Москву · может не работать в России</summary>
+<button data-qr="qr2" aria-pressed="false" data-host="mt" data-key="842c109995aea8c7a9f4bc079a2e77f8"><span>Москва → Финляндия<small>WebSocket</small></span></button>
+</details>
 <details><summary>Временно недоступны (2)</summary>
 <button disabled aria-pressed="false" data-host="fi" data-key="78494d538945cb34e5848514baa02f1f"><span>Недоступен<small>Финляндия · WebSocket Lanes</small></span></button>
 <button disabled aria-pressed="false" data-host="fi" data-key="842c109995aea8c7a9f4bc079a2e77f8"><span>Недоступен<small>Финляндия · WebSocket</small></span></button>
