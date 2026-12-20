@@ -43,6 +43,7 @@ aside b{font-size:18px}
 aside small{max-width:300px}
 footer{padding:24px 0;border-top:1px solid #202936;flex-wrap:wrap;font-size:15px}
 .vpn{gap:0}
+nav summary{cursor:pointer;font-size:.85rem;padding:.4rem 0}nav button:disabled{opacity:.6;cursor:not-allowed}
 </style>
 <style id="compact" media="(max-width: 900px), (orientation: portrait) and (max-width: 1180px)">
 /* Scale the complete layout together on wide portrait WebViews. */
@@ -76,6 +77,7 @@ footer{justify-content:center;gap:.25rem 1.25rem;font-size:.94rem;padding:1.25re
   strong img{width:2rem}
   .row{grid-template-columns:1fr}
 }
+nav summary{cursor:pointer;font-size:.85rem;padding:.4rem 0}nav button:disabled{opacity:.6;cursor:not-allowed}
 </style>
 </head>
 <body>
@@ -86,17 +88,20 @@ footer{justify-content:center;gap:.25rem 1.25rem;font-size:.94rem;padding:1.25re
 <h1>Бесплатные прокси<br>для <em>Telegram</em></h1>
 <p>Начните с основного. Если сообщения или видео не загружаются, попробуйте другой вариант.</p>
 <nav aria-label="Выбор прокси">
-<button aria-pressed="true" data-host="fi" data-key="78494d538945cb34e5848514baa02f1f"><span>Основной<small>Финляндия · WebSocket Lanes</small></span></button>
-<button aria-pressed="false" data-host="fi" data-key="842c109995aea8c7a9f4bc079a2e77f8"><span>Альтернативный<small>Финляндия · WebSocket</small></span></button>
-<button aria-pressed="false" data-host="mt" data-key="842c109995aea8c7a9f4bc079a2e77f8"><span>Через Москву<small>Москва → Финляндия</small></span></button>
+<button aria-pressed="true" data-url="https://t.me/proxy?server=mt3.vormx.xyz&amp;port=443&amp;secret=ee8a15b35bbee630413053b19f9f8a40396d74332e766f726d782e78797a" data-qr="qr-mt3"><span>��������<small>MTProto � MT3</small></span></button>
+<button data-qr="qr2" aria-pressed="false" data-host="mt" data-key="842c109995aea8c7a9f4bc079a2e77f8"><span>Через Москву<small>Москва → Финляндия</small></span></button>
+<details><summary>�������� ���������� (2)</summary>
+<button disabled aria-pressed="false" data-host="fi" data-key="78494d538945cb34e5848514baa02f1f"><span>����������<small>Финляндия · WebSocket Lanes</small></span></button>
+<button disabled aria-pressed="false" data-host="fi" data-key="842c109995aea8c7a9f4bc079a2e77f8"><span>����������<small>Финляндия · WebSocket</small></span></button>
+</details>
 </nav>
-<div class="row"><a class="go" href="https://t.me/webproxy?server=fi.vormx.xyz&amp;secret=dd78494d538945cb34e5848514baa02f1f">Открыть в Telegram ↗</a><button id="copy">Копировать</button></div>
+<div class="row"><a class="go" href="https://t.me/proxy?server=mt3.vormx.xyz&amp;port=443&amp;secret=ee8a15b35bbee630413053b19f9f8a40396d74332e766f726d782e78797a">Открыть в Telegram ↗</a><button id="copy">Копировать</button></div>
 </div>
-<aside><img id="qr" src="/qr0.png" alt="QR-код выбранного прокси"><b>Подключить телефон</b><small>Наведите камеру на QR-код и подтвердите подключение в Telegram</small></aside>
+<aside><img id="qr" src="/qr-mt3.png" alt="QR-код выбранного прокси"><b>Подключить телефон</b><small>Наведите камеру на QR-код и подтвердите подключение в Telegram</small></aside>
 </section>
 <footer><a href="https://t.me/murinvpn/15">Прокси в Telegram ↗</a><a href="https://t.me/VPNforTGbot?start=SS00NjI" class="vpn"><img src="/rocket.png" alt="">3 дня Murin VPN бесплатно ↗</a></footer>
 </main>
-<script src="/app.js?v=12"></script>
+<script src="/app.js?v=13"></script>
 <script data-goatcounter="https://yimmyt.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
